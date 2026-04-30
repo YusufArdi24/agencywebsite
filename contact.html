@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hubungi Kami - DesignHub</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar sticky">
+        <div class="container">
+            <div class="navbar-wrapper">
+                <div class="logo">
+                    <i class="fas fa-bezier-curve"></i> DesignHub
+                </div>
+                <button class="hamburger" id="hamburger" title="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">Tentang</a></li>
+                    <li><a href="services.html">Layanan</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html" class="active cta-btn">Hubungi</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== PAGE HEADER ===== -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-aos="fade-up">Hubungi Kami</h1>
+            <p data-aos="fade-up" data-aos-delay="100">Kami siap membantu mewujudkan visi desain Anda. Hubungi kami sekarang!</p>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper" data-aos="fade-right" data-aos-delay="100">
+                    <h2>Kirim Pesan Kepada Kami</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap *</label>
+                            <input 
+                                type="text" 
+                                id="name" 
+                                name="name" 
+                                placeholder="Masukkan nama Anda"
+                                required
+                            >
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                placeholder="Masukkan email Anda"
+                                required
+                            >
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Nomor Telepon</label>
+                            <input 
+                                type="tel" 
+                                id="phone" 
+                                name="phone" 
+                                placeholder="Masukkan nomor telepon"
+                            >
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="company">Nama Perusahaan</label>
+                            <input 
+                                type="text" 
+                                id="company" 
+                                name="company" 
+                                placeholder="Masukkan nama perusahaan"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Layanan yang Dibutuhkan *</label>
+                            <select id="service" name="service" required>
+                                <option value="">-- Pilih Layanan --</option>
+                                <option value="branding">Branding & Logo</option>
+                                <option value="web">Web Design</option>
+                                <option value="ui">UI/UX Design</option>
+                                <option value="motion">Motion & Animation</option>
+                                <option value="photography">Photography & Editing</option>
+                                <option value="print">Print Design</option>
+                                <option value="other">Lainnya</option>
+                            </select>
+                            <span class="error-message" id="serviceError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Pesan *</label>
+                            <textarea 
+                                id="message" 
+                                name="message" 
+                                rows="6" 
+                                placeholder="Jelaskan kebutuhan desain Anda..."
+                                required
+                            ></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+
+                        <div class="form-group checkbox">
+                            <input 
+                                type="checkbox" 
+                                id="agree" 
+                                name="agree"
+                                required
+                            >
+                            <label for="agree">Saya setuju dengan kebijakan privasi dan terms of service</label>
+                            <span class="error-message" id="agreeError"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large">Kirim Pesan</button>
+                        <div class="form-message" id="formMessage"></div>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info-wrapper" data-aos="fade-left" data-aos-delay="100">
+                    <h2>Informasi Kontak</h2>
+                    
+                    <div class="contact-info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Alamat</h3>
+                            <p>Jl. Sudirman No. 123<br>Jakarta Pusat 12190<br>Indonesia</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Telepon</h3>
+                            <p>
+                                <a href="tel:+62211234567">+62 (21) 1234-567</a><br>
+                                <a href="tel:+62218765432">+62 (21) 8765-432</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Email</h3>
+                            <p>
+                                <a href="mailto:hello@designhub.id">hello@designhub.id</a><br>
+                                <a href="mailto:support@designhub.id">support@designhub.id</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Jam Operasional</h3>
+                            <p>
+                                Senin - Jumat: 09:00 - 18:00<br>
+                                Sabtu: 10:00 - 16:00<br>
+                                Minggu: Libur
+                            </p>
+                        </div>
+                    </div>
+
+                    <h3 class="social-title">Follow Media Sosial Kami</h3>
+                    <div class="social-links-large">
+                        <a href="#" class="social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ SECTION ===== -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Pertanyaan Umum</h2>
+                <p>Jawaban untuk pertanyaan yang sering diajukan klien kami</p>
+            </div>
+
+            <div class="faq-grid">
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faq-question">
+                        <h3>Berapa harga untuk proyek desain?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Harga tergantung dari scope, kompleksitas, dan durasi proyek. Kami menawarkan berbagai paket 
+                            dari starter hingga premium. Hubungi kami untuk konsultasi gratis dan penawaran khusus.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faq-question">
+                        <h3>Berapa lama waktu pengerjaan proyek?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Timeline tergantung dari jenis dan skala proyek. Proyek sederhana bisa selesai dalam 1-2 minggu, 
+                            sedangkan proyek besar bisa memakan waktu 1-3 bulan atau lebih.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faq-question">
+                        <h3>Apakah Anda menerima revisi?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Ya, setiap paket kami include beberapa ronde revisi. Jumlah revisi tergantung dari paket yang 
+                            dipilih. Revisi unlimited juga tersedia untuk paket premium.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="faq-question">
+                        <h3>Bagaimana proses pembayaran?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Kami menerima berbagai metode pembayaran: transfer bank, e-wallet, dan credit card. 
+                            Biasanya kami minta 50% di awal sebagai deposit dan 50% setelah project selesai.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="500">
+                    <div class="faq-question">
+                        <h3>Apakah Anda bekerja dengan klien remote?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Tentu! Kami melayani klien dari seluruh Indonesia maupun internasional. Komunikasi dilakukan 
+                            melalui email, Zoom, Slack, dan tools kolaborasi online lainnya.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="600">
+                    <div class="faq-question">
+                        <h3>Apa yang termasuk dalam deliverables?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Deliverables tergantung dari jenis layanan. Biasanya include: file design (PSD, AI, Figma), 
+                            format export (PNG, JPG, SVG), dan jika perlu source code untuk web design.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>DesignHub</h4>
+                    <p>Agensi desain digital yang berdedikasi menciptakan solusi visual terbaik untuk bisnis Anda.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">Tentang</a></li>
+                        <li><a href="services.html">Layanan</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Social Media</h4>
+                    <div class="social-links">
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DesignHub. Semua hak dilindungi. | Dibuat dengan <i class="fas fa-heart"></i> oleh DesignHub</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
